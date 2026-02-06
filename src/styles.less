@@ -1,0 +1,1254 @@
+:root {
+  --font-color: black;
+  --font-color2: white;
+  --btn-bg-color: #ddd6d0;
+  --btn-text-color: black;
+  --link-bg-color: #c9c3b9;
+  --bg-color: #ddd6d0;
+  --disabled-color: rgba(0, 0, 0, 0.25);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+.ant-message-notice-content {
+  background-color: var(--bg-color) !important;
+  box-shadow: 0px 0px 20px rgba(241, 73, 2, 0.249);
+}
+
+.ant-modal {
+  border-radius: 1rem;
+  overflow: hidden;
+  padding: 1px;
+  background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+}
+
+.ant-modal-content {
+  border-radius: 1rem !important;
+  background-color: var(--bg-color) !important;
+
+  & .ant-modal-header {
+    background-color: var(--bg-color) !important;
+    border-bottom: 0;
+    border-radius: 1rem;
+  }
+
+  & .ant-modal-footer {
+    border-top: 0;
+  }
+}
+
+input:-internal-autofill-selected {
+  background-color: 'unset' !important;
+}
+
+.component__table_selector {
+  background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+  border: none;
+  & .table_selector__row {
+    display: grid;
+    grid-gap: 1px;
+
+    &:not(:last-child) {
+      margin-bottom: 1px;
+    }
+
+    & > span {
+      background-color: var(--bg-color) !important;
+      padding: 0.2rem 0.1rem;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    & > .selected {
+      background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+      color: white;
+    }
+  }
+
+  & > .table_selector__row:first-child span:first-child {
+    border-top-left-radius: 1rem;
+  }
+
+  & > .table_selector__row:first-child span:last-child {
+    border-top-right-radius: 1rem;
+  }
+
+  & > .table_selector__row:last-child span:first-child {
+    border-bottom-left-radius: 1rem;
+  }
+
+  & > .table_selector__row:last-child span:last-child {
+    border-bottom-right-radius: 1rem;
+  }
+}
+
+body > *,
+#root {
+  .rounded .component__button,
+  .rounded {
+    border-radius: 1rem;
+  }
+
+  .hoverable {
+    &:hover {
+      background: linear-gradient(90deg, #fe8a00 0%, #f93c00 100%) !important;
+      color: var(--font-color2) !important;
+      & div,
+      span {
+        color: var(--font-color2) !important;
+      }
+    }
+  }
+
+  .component__input,
+  .component__button,
+  .component__master_card,
+  .component__branch_card,
+  .component__select,
+  .component__employee_card,
+  .component__select_service,
+  .component__service_card,
+  .component__login_switch,
+  .component__time_picker,
+  .component__notification_card {
+    display: flex;
+    align-items: center;
+    min-width: 360px;
+    max-width: 360px !important;
+    padding: 1rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+    user-select: none;
+    overflow: hidden;
+  }
+
+  .component__time_picker {
+    background-color: var(--bg-color) !important;
+    padding: 0.5rem 1rem;
+    border: none;
+    & input {
+      text-align: center;
+      font-size: 1.25rem !important;
+      line-height: 1.25rem;
+    }
+  }
+  .ant-picker-panel-container {
+    background-color: var(--bg-color) !important;
+    & .ant-picker-panel,
+    .ant-picker-header,
+    .ant-picker-footer {
+      border: unset;
+    }
+  }
+
+  .component__md_button {
+    min-width: 270px;
+    max-width: 270px !important;
+    padding: 0.5rem !important;
+  }
+
+  .layout__mobile .component__md_button {
+    min-width: 220px !important;
+    max-width: 220px !important;
+    padding: 0.5rem !important;
+  }
+
+  .layout__mobile .component__input,
+  .layout__mobile .component__button,
+  .layout__mobile .component__master_card,
+  .layout__mobile .component__branch_card,
+  .layout__mobile .component__select,
+  .layout__mobile .component__employee_card,
+  .layout__mobile .component__select_service,
+  .layout__mobile .component__service_card,
+  .layout__mobile .component__time_picker,
+  .layout__mobile .component__notification_card {
+    min-width: 280px;
+    max-width: 280px !important;
+    padding: 0.75rem !important;
+    font-size: 1rem;
+  }
+
+  .component__notification_card {
+    background-color: var(--bg-color) !important;
+    & .ant-collapse-item {
+      width: -webkit-fill-available;
+    }
+
+    & .ant-collapse-content {
+      background-color: var(--bg-color) !important;
+    }
+
+    &[class*='disabled'] {
+      & span,
+      div {
+        color: var(--disabled-color) !important;
+      }
+
+      & .component__more_button {
+        border-color: var(--disabled-color);
+      }
+    }
+
+    & .ant-collapse-header {
+      // padding: 0;
+      width: 100%;
+      max-width: 100%;
+      & .ant-collapse-header-text {
+        width: 90%;
+      }
+
+      & .ant-collapse-expand-icon {
+        width: 10%;
+      }
+    }
+  }
+
+  .transparent {
+    background: transparent;
+  }
+
+  .shadow {
+    box-shadow: 0px 0px 20px rgba(241, 73, 2, 0.249);
+    transition: box-shadow 0.5s;
+    &:focus-within {
+      box-shadow: 0px 0px 15px rgba(247, 54, 0, 0.5);
+    }
+
+    &[class*='disabled'] {
+      box-shadow: 0px 0px 20px transparent;
+    }
+  }
+
+  .link {
+    background-color: var(--link-bg-color) !important;
+  }
+
+  .component__calendar {
+    background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+    border-radius: 1rem;
+    color: var(--font-color2);
+    overflow: auto;
+    max-width: 500px;
+    margin-bottom: 1rem;
+    & .ant-picker-content th {
+      color: var(--font-color2);
+      text-decoration: underline;
+    }
+
+    & > .ant-picker-panel {
+      background: inherit;
+      border: none;
+      border-radius: 1rem;
+    }
+
+    & .ant-picker-cell-disabled div {
+      color: rgba(0, 0, 0, 0.25);
+    }
+
+    & .ant-picker-cell:not([class*='ant-picker-cell-disabled']) .ant-picker-cell-inner {
+      border: 1px solid white;
+      color: white;
+      padding: 3px;
+      height: 30px;
+      width: 30px;
+
+      & :hover {
+        color: black;
+      }
+    }
+
+    & .ant-picker-cell-selected:not([class*='ant-picker-cell-disabled']) .ant-picker-cell-inner {
+      background-color: white;
+      color: black !important;
+    }
+
+    .ant-picker-cell-in-view.ant-picker-cell-selected[class*='ant-picker-cell-disabled'] .ant-picker-cell-inner {
+      background: unset;
+    }
+
+    & .ant-picker-cell-inner {
+      color: var(--font-color);
+
+      border-radius: 50% !important;
+
+      &::before {
+        border: none !important;
+      }
+    }
+  }
+
+  .component__calendar[class*='mobile'] {
+    max-width: 85vw;
+  }
+
+  .calendar__controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem 0;
+    user-select: none;
+
+    & .calendar_controls__month {
+      text-transform: uppercase;
+      font-size: 1.5rem;
+      & input {
+        text-transform: uppercase;
+        font-size: 1.5rem;
+        text-align: center;
+      }
+    }
+  }
+
+  .component__desktop_notifications,
+  .component__mobile_notifications {
+    user-select: none;
+    filter: drop-shadow(0 0 20px rgb(241 73 2 / 25%));
+    & .ant-badge-count {
+      font-size: 1rem;
+      box-shadow: unset;
+    }
+
+    & svg {
+      fill: #fe8c00;
+    }
+  }
+
+  .component__mobile_notifications {
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+    z-index: 10;
+
+    & svg {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  .component__desktop_notifications {
+    position: absolute;
+    right: 5rem;
+    top: 2.5rem;
+    z-index: 10;
+
+    & svg {
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+  }
+
+  .component__desktop_menu {
+    position: absolute;
+    left: 5rem;
+    top: 2.5rem;
+    z-index: 10;
+
+    & svg {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  .component__mobile_menu {
+    background-image: url('./assets/background.png');
+    background-position: bottom;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    height: 4rem;
+    z-index: 10;
+  }
+
+  .mobile_menu__items {
+    user-select: none;
+    list-style: none;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-gap: 0.5rem;
+    padding: 0 1rem;
+  }
+
+  .desktop_menu__items {
+    position: absolute;
+    background-color: var(--bg-color) !important;
+    top: 3rem;
+    left: 0;
+    margin: 0;
+    padding: 1rem 0;
+    list-style: none;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+    user-select: none;
+    border-radius: 0.4rem;
+    display: none;
+    border: 1px solid #fe8c00;
+    color: var(--font-color);
+
+    & > li {
+      margin-bottom: 0.3rem;
+      padding: 0.25rem 1.5rem;
+
+      & .desktop_menu__item {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        color: var(--font-color);
+        font-size: 1.25rem;
+        display: flex;
+        align-items: center;
+      }
+
+      &:hover {
+        background-color: #d6c3b4;
+      }
+
+      &:last-child {
+        margin-bottom: 0rem;
+      }
+    }
+  }
+
+  .mobile_menu__item {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    & > span {
+      text-align: center;
+      background-color: var(--bg-color) !important;
+    }
+  }
+
+  .mobile_menu__item_icon {
+    padding: 0.7rem;
+    border-radius: 16px;
+    box-shadow: 0 0 10px #f93c00;
+    width: 3rem;
+    height: 3rem;
+
+    & svg {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+  }
+
+  .desktop_menu__item_icon {
+    margin-right: 1rem;
+
+    & svg {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+  }
+
+  .menu_items__shown {
+    display: block;
+  }
+
+  .layout__mobile .component__appointment_card {
+    min-width: 300px;
+    padding: 0.75rem 1.5rem;
+  }
+
+  .component__appointment_card {
+    background-color: var(--bg-color) !important;
+    padding: 1rem 2rem;
+    width: min-content;
+    min-width: 400px;
+    position: relative;
+  }
+
+  .component__appointment_card[class*='mobile'] {
+    min-width: 70vw;
+  }
+
+  .appointment_card__row {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    white-space: nowrap;
+    color: #fe8c00;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .appointment_card__row_text {
+    margin-left: 1rem;
+    color: var(--font-color);
+    white-space: break-spaces;
+  }
+
+  .card_full__about {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+
+  .card_full__image {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    margin-right: 1rem;
+    background-color: bisque;
+
+    & > img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .card_full__name {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card_full__description {
+    margin: 1rem 0;
+  }
+
+  .card_full__info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1rem;
+
+    & > span {
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+  }
+
+  .component__layout {
+    width: 100%;
+    height: 100%;
+    background-image: url('./assets/background.png');
+    background-position: top;
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .layout__mobile {
+    padding-bottom: 4.5rem;
+  }
+
+  .layout__mobile .component__page_title {
+    max-width: 100%;
+  }
+
+  .component__page_title {
+    max-width: 70%;
+    margin-top: 2rem;
+    margin-bottom: 2rem !important;
+    text-align: center;
+    color: var(--font-color) !important;
+    letter-spacing: 1px;
+    font-weight: 400 !important;
+    font-size: 35px !important;
+    font-style: normal;
+
+    &[class*='mobile_title'] {
+      font-size: 30px !important;
+    }
+
+    &[class*='has_subtitle'] {
+      margin-bottom: 0.5rem !important;
+    }
+  }
+
+  .layout__mobile .component__page_subtitle {
+    max-width: 80%;
+  }
+
+  .component__page_subtitle {
+    margin-bottom: 2rem;
+    max-width: 60%;
+    text-align: center;
+    white-space: break-spaces;
+  }
+
+  a {
+    transition: none;
+  }
+
+  a.component__button {
+    padding: 0.75rem !important;
+    line-height: inherit;
+  }
+
+  .component__button {
+    border: none !important;
+    background-color: var(--btn-bg-color) !important;
+    min-height: 32px;
+    height: auto;
+    padding: 0.75rem;
+    color: var(--font-color);
+    white-space: break-spaces;
+    text-align: center;
+    justify-content: center;
+
+    &:focus {
+      color: var(--font-color);
+    }
+
+    &[class*='button__active'] {
+      background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+      color: var(--font-color2);
+    }
+  }
+
+  .menu_item__wrapper {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+  }
+
+  .component__image {
+    width: 6rem;
+    height: 6rem;
+    background-color: aliceblue;
+    border-radius: 50%;
+    overflow: hidden;
+
+    & img {
+      width: 100%;
+    }
+  }
+
+  .component__branch_card {
+    background-color: var(--bg-color) !important;
+    flex-direction: column;
+    font-size: 1.25rem;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+
+    &[class*='disabled'] {
+      color: var(--disabled-color);
+      cursor: not-allowed;
+    }
+  }
+
+  .component__master_card {
+    position: relative;
+    background-color: var(--bg-color) !important;
+    // max-width: 25vw;
+    border: none;
+    gap: 0.5rem;
+    & div {
+      color: var(--font-color);
+      white-space: break-spaces;
+    }
+  }
+
+  .master_card__common {
+    border: none;
+  }
+
+  .ant-timeline-item-head {
+    background-color: #f83600;
+  }
+
+  .component__divider {
+    background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+    height: 3px;
+    min-height: 3px;
+    max-width: 600px;
+    min-width: 300px;
+  }
+
+  .ant-timeline-item-tail {
+    border: none;
+  }
+
+  .layout__mobile .ant-typography,
+  .layout__mobile .ant-form-item-label {
+    font-size: 1rem;
+  }
+
+  .ant-typography,
+  .ant-form-item-label {
+    color: var(--font-color);
+    font-size: 1.25rem;
+    font-weight: 300;
+  }
+
+  .ant-switch {
+    background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%) !important;
+  }
+
+  .ant-input {
+    color: var(--font-color);
+    text-align: center;
+  }
+
+  .ant-checkbox-wrapper {
+    color: var(--font-color);
+    display: flex;
+    align-items: center;
+    min-height: 25px;
+    margin: 0;
+  }
+
+  .component__confirm_appointment {
+    .ant-timeline-item {
+      display: flex;
+      align-items: center;
+    }
+
+    .ant-timeline-item-content {
+      position: static;
+      font-size: 1.25rem !important;
+      min-height: 1.25rem !important;
+    }
+  }
+
+  .ant-checkbox {
+    border-radius: 50%;
+    top: 0;
+    & + span {
+      padding: 0 15px;
+      width: 100%;
+    }
+
+    &:not(.ant-checkbox-checked) .ant-checkbox-inner {
+      border: 1px solid black;
+      background-color: var(--bg-color);
+    }
+  }
+
+  .ant-checkbox-inner {
+    height: 20px;
+    width: 20px;
+    &::after {
+      content: none !important;
+    }
+    border-radius: 50% !important;
+  }
+
+  .ant-checkbox-checked {
+    &::after {
+      border: none;
+    }
+  }
+
+  .title__text {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 1.25rem;
+    letter-spacing: 0.5rem;
+    margin-left: 5px;
+    font-family: 'Syne', sans-serif;
+  }
+
+  .title__custom_text {
+    font-weight: 800;
+    font-family: 'Krona One', sans-serif;
+    font-size: 3rem;
+    color: #f14902;
+  }
+
+  .component__login_switch {
+    padding: 0 !important;
+    justify-content: center;
+    min-width: unset;
+    & .ant-radio-button-wrapper:first-child {
+      border-top-left-radius: 1rem;
+      border-bottom-left-radius: 1rem;
+    }
+    & .ant-radio-button-wrapper:last-child {
+      border-top-right-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+    }
+
+    & > label {
+      border: none !important;
+      background-color: var(--bg-color) !important;
+    }
+    & span {
+      color: var(--font-color);
+      font-size: 1rem;
+    }
+
+    & .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+      background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%) !important;
+
+      & span {
+        color: var(--font-color2);
+      }
+    }
+  }
+
+  .link_button {
+    position: relative;
+  }
+
+  .link_button__delete {
+    position: absolute;
+    right: -45px;
+    top: 7.25px;
+    width: 35px;
+    height: 35px;
+    background-color: var(--bg-color) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 1px solid #fe8c00;
+
+    & > svg {
+      fill: #58534a;
+    }
+  }
+
+  .layout__mobile .component__service_card {
+    max-width: 300px !important;
+  }
+
+  .component__service_card {
+    background-color: var(--bg-color) !important;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+    padding: 0 !important;
+    border: none;
+
+    & .ant-card-actions {
+      background-color: var(--bg-color) !important;
+      border: none;
+      border-radius: 1rem !important;
+
+      & span {
+        color: var(--font-color);
+        font-weight: 500;
+        & svg {
+          fill: var(--font-color);
+        }
+      }
+
+      & > li:not(:last-child) {
+        border-color: #fe8c00;
+      }
+    }
+
+    & .ant-card-head {
+      border-bottom: none;
+    }
+
+    & .ant-card-body {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+  }
+
+  .ant-select-item-option-selected {
+    background-color: rgba(254, 140, 0, 0.6) !important;
+  }
+
+  .component__select {
+    background-color: var(--bg-color) !important;
+    padding: 0 !important;
+    height: auto !important;
+
+    & .ant-select-selector {
+      width: 100%;
+      padding: 0.5rem 1rem !important;
+      height: auto !important;
+      border-radius: 1rem !important;
+      background-color: var(--btn-bg-color) !important;
+      border: none !important;
+      outline: none !important;
+      box-shadow: unset !important;
+      &:hover {
+        outline: none;
+        border: none;
+      }
+    }
+
+    &:not(.ant-select-open) .ant-select-arrow {
+      color: black;
+    }
+  }
+
+  .layout__mobile .component__input {
+    padding: 0.75rem;
+  }
+
+  .component__input {
+    background-color: var(--bg-color) !important;
+    border: none !important;
+    outline: none !important;
+    padding: 0.5rem 1rem !important;
+    box-shadow: none !important;
+
+    & > input {
+      background-color: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+    }
+
+    &:has(.ant-input-status-error) {
+      background-color: #fe8c00 !important;
+    }
+
+    &:disabled {
+      background-color: var(--bg-color) !important;
+    }
+  }
+
+  .empty_card {
+    & .ant-card-body {
+      padding: 0;
+    }
+  }
+
+  .component__more_button {
+    border-radius: 50%;
+    border: 1px solid #fe8c00;
+    padding: 0.5rem;
+    right: 0 !important;
+  }
+
+  .component__appointments_table {
+    max-width: 90vw;
+    padding: 1rem;
+
+    & .appointments_table__employee_avatar {
+      border: 3.5px solid white;
+    }
+
+    & .ant-table {
+      background: unset;
+    }
+
+    & .ant-table-cell[data-filled='true'] {
+      background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%) !important;
+      color: white;
+      max-width: 250px;
+      position: relative;
+      & .info:hover {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      & .appointment_controls {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        display: flex;
+        flex-direction: column;
+
+        & > span {
+          margin-bottom: 0.25rem;
+        }
+      }
+
+      & .appointment_button {
+        margin-top: 1rem;
+        // position: absolute;
+        // bottom: 1rem;
+        // width: 100%;
+      }
+    }
+
+    & th,
+    & td {
+      background-color: transparent !important;
+      border-bottom: 1px solid #fe8c00 !important;
+
+      &[class='ant-table-cell']::before {
+        display: none;
+      }
+    }
+
+    & .ant-table-cell-row-hover {
+      background: unset !important;
+    }
+
+    & .ant-table-thead {
+      position: sticky;
+      top: -1rem;
+      background-color: var(--bg-color) !important;
+      z-index: 1;
+    }
+  }
+
+  .design_request__text {
+    font-size: 1.25rem;
+    max-width: 50vw;
+    text-align: center;
+
+    &[class*='mobile'] {
+      max-width: 90vw;
+    }
+  }
+
+  .gallery_control {
+    padding: 0.25rem;
+    border-radius: 50%;
+    border: 1px solid #fe8c00;
+    & svg {
+      fill: #fe8c00;
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+  }
+
+  .effect__border {
+    padding: 1px;
+    background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+    width: fit-content;
+    height: fit-content;
+    transition: background 0.5s;
+
+    &:focus-within:has(.component__input, .component__time_picker, .component__select) {
+      background: unset;
+    }
+
+    &[class*='disabled'] {
+      background: var(--disabled-color);
+    }
+  }
+
+  .layout__mobile .company__description {
+    min-width: 250px;
+  }
+
+  .company__description {
+    white-space: pre-wrap;
+    text-align: center;
+    border-image: linear-gradient(90deg, #fe8c00 0%, #f83600 100%) 1;
+    border-top: 3px solid transparent;
+    border-bottom: 3px solid transparent;
+    min-width: 450px;
+    padding: 1rem 0;
+  }
+
+  .service_radio_button .ant-radio-inner {
+    background-color: var(--bg-color) !important;
+    border: 1px solid black;
+  }
+
+  .tooltip_icon {
+    padding: 5px;
+    background-color: var(--bg-color) !important;
+    border-radius: 50%;
+
+    & svg {
+      fill: #f93c00;
+    }
+  }
+
+  .component__employee_card {
+    background-color: var(--bg-color) !important;
+    flex-direction: column;
+
+    & .employee_card__info {
+      display: flex;
+      height: 80px;
+      width: 100%;
+
+      & .employee_info__text {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        justify-content: center;
+        padding-left: 1rem;
+        overflow: hidden;
+      }
+    }
+
+    & .employee_card__appointment {
+      width: 100%;
+      font-size: 1rem;
+      & .ant-timeline-item-last {
+        padding-bottom: 0;
+        & > .ant-timeline-item-content {
+          min-height: unset;
+        }
+      }
+    }
+
+    &[class*='disabled'] {
+      color: var(--disabled-color);
+
+      & .ant-avatar {
+        filter: grayscale(1);
+      }
+    }
+  }
+
+  .layout__mobile .component__select_service {
+    padding: 0 !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .component__select_service {
+    background-color: var(--bg-color) !important;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+    position: relative;
+    overflow: visible;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0 !important;
+    padding-bottom: 1rem !important;
+    & .select_service__groups_list {
+      padding: 0 1rem;
+      width: 100%;
+
+      & .ant-tabs-nav {
+        margin: 0 -1rem 16px;
+
+        & .ant-tabs-nav-operations {
+          display: none;
+        }
+
+        & .ant-tabs-tab {
+          padding: 12px 6px;
+        }
+      }
+      // & .groups_list__item {
+      //   &:not(:last-child) {
+      //     margin-right: 0.5rem;
+      //   }
+      //   height: 100%;
+      //   border-bottom: 1px solid black;
+      // }
+    }
+
+    & .select_service__super_groups_list {
+      position: absolute;
+      top: -41px;
+      margin: 0 -1px;
+      width: 100%;
+
+      & .ant-tabs-nav {
+        margin-bottom: 0;
+        margin: 0 -1px;
+
+        & .ant-tabs-nav-more {
+          border: 1px solid rgba(5, 5, 5, 0.06);
+          border-radius: 8px 8px 0 0;
+          background-color: var(--bg-color);
+          display: none;
+        }
+
+        & .ant-tabs-tab,
+        .ant-tabs-nav-add {
+          background-color: var(--bg-color);
+        }
+
+        & .ant-tabs-tab-active {
+          background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+          border-bottom: none;
+
+          & .ant-tabs-tab-btn,
+          .ant-tabs-tab-remove {
+            color: white;
+          }
+        }
+      }
+    }
+
+    & .ant-radio {
+      margin-right: 1rem;
+      & + * {
+        padding: 0;
+      }
+    }
+    & .ant-radio-inner {
+      box-shadow: unset;
+      &::after {
+        content: unset;
+        animation: unset;
+      }
+    }
+
+    & .ant-radio-checked {
+      box-shadow: unset;
+
+      &::after {
+        content: unset;
+        animation: unset;
+      }
+      & .ant-radio-inner {
+        border-color: #f93c00 !important;
+        background-color: #f93c00 !important;
+      }
+    }
+
+    & .ant-tabs-content-holder div {
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    // &::before {
+    //   position: absolute;
+    //   top: -2.15rem;
+    //   left: -1px;
+    //   content: 'Услуги';
+    //   font-size: 1rem;
+    //   line-height: 1.1rem;
+    //   border-bottom: 0;
+    //   border-radius: 1rem 1rem 0 0;
+    //   padding: 0.5rem 1.5rem;
+    //   background: linear-gradient(90deg, #fe8c00 0%, #f83600 100%);
+    //   color: white;
+    // }
+  }
+
+  .component__grid {
+    display: grid;
+  }
+
+  .layout__mobile .component__grid {
+    height: unset !important;
+    margin: 1rem 0;
+  }
+
+  .ant-pagination-prev button,
+  .ant-pagination-next button,
+  .ant-pagination-item {
+    background-color: transparent !important;
+    border-radius: 50% !important;
+  }
+
+  .ant-upload-list-item-info {
+    background-color: transparent;
+  }
+
+  .component__gallery_image {
+    width: 100%;
+    & .ant-image-img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+  }
+
+  .component__schedule_card {
+    & .ant-card-head-title {
+      white-space: unset;
+    }
+  }
+}
+
+.forgot_password__hint {
+  cursor: pointer;
+}

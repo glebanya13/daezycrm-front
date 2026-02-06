@@ -1,0 +1,63 @@
+{
+  "name": "new-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@ant-design/cssinjs": "1.6.1",
+    "@ant-design/icons": "4.7.0",
+    "@reduxjs/toolkit": "1.8.5",
+    "@testing-library/jest-dom": "5.16.5",
+    "@testing-library/react": "13.4.0",
+    "@testing-library/user-event": "13.5.0",
+    "@types/jest": "27.5.2",
+    "@types/node": "16.11.60",
+    "@types/react": "18.0.21",
+    "@types/react-dom": "18.0.6",
+    "@vitejs/plugin-react": "3.1.0",
+    "antd": "5.3.0",
+    "classnames": "2.3.2",
+    "dayjs": "1.11.7",
+    "libphonenumber-js": "1.10.18",
+    "lodash": "4.17.21",
+    "pluralize-ru-ts": "1.1.0",
+    "react": "18.2.0",
+    "react-avatar-edit": "1.2.0",
+    "react-cookie": "4.1.1",
+    "react-device-detect": "2.2.2",
+    "react-dom": "18.2.0",
+    "react-redux": "8.0.4",
+    "react-router-dom": "6.4.1",
+    "typescript": "4.8.3",
+    "uuid": "9.0.0",
+    "vite": "4.1.4",
+    "web-vitals": "2.1.4"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/lodash": "4.14.191",
+    "@types/uuid": "9.0.0",
+    "@typescript-eslint/eslint-plugin": "5.38.1",
+    "@typescript-eslint/parser": "5.38.1",
+    "eslint": "7.32.0",
+    "eslint-config-google": "0.14.0",
+    "eslint-config-prettier": "8.5.0",
+    "eslint-plugin-react": "7.32.2",
+    "less": "4.1.3"
+  }
+}
